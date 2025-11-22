@@ -1,0 +1,8 @@
+{
+  "theme": "dark",
+  "whisper_model": "tiny",
+  "audio_format": "mp3",
+  "sample_rate": 44100,
+  "base_folder": "audio_inputs",
+  "results_folder": "results"
+}

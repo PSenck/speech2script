@@ -1,0 +1,21 @@
+# Modern Audio Recorder & Transcriber - Dependencies
+# Python 3.10+ recommended
+
+# UI Framework - Modern, styled widgets
+customtkinter>=5.2.0
+
+# Audio Processing
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.24.0
+pydub>=0.25.1
+
+# Visualization
+matplotlib>=3.7.0
+
+# Transcription (choose one):
+openai-whisper>=20230314  # Original OpenAI Whisper
+# faster-whisper>=0.10.0  # Uncomment for faster performance (recommended)
+
+# Utilities
+Pillow>=10.0.0  # For icons and images

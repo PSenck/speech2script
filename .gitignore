@@ -1,0 +1,13 @@
+/.claude
+/_saves
+/audio_inputs
+/results
+audio_recorder.log
+audio_transcription.txt
+claude.md
+image_gui.PNG
+README.md
+ffmpeg_linux
+
+/ffmpeg_linux
+/ffmpeg_win
